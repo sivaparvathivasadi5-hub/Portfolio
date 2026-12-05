@@ -1,0 +1,11 @@
+{
+  "passwordMismatch": "Passwords do not match.",
+  "required": "This field is required.",
+  "invalidType": "Enter a valid value.",
+  "invalidFormat": "Use a valid format.",
+  "tooSmall": "Enter at least {{minimum}} characters.",
+  "tooLarge": "Enter no more than {{maximum}} characters.",
+  "invalid": "The value is invalid.",
+  "invalidUrl": "Enter a valid http or https URL.",
+  "invalidDateRange": "The end month must be the same as or later than the start month."
+}

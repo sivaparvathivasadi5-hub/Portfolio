@@ -1,0 +1,18 @@
+{
+  "notFoundTitle": "We couldn't find that page",
+  "notFoundDescription": "The address may be outdated or the page may have moved.",
+  "forbiddenTitle": "Access is not available",
+  "forbiddenDescription": "Your account does not have permission to view this page.",
+  "returnHome": "Return home",
+  "boundaryTitle": "Something went wrong",
+  "boundaryMessage": "The page could not be displayed. Reload to try again.",
+  "retry": "Reload page",
+  "networkError": "Network request failed. Check your connection and try again.",
+  "unauthorized": "Your session has expired. Sign in again.",
+  "forbidden": "You do not have permission to do that.",
+  "conflict": "This change conflicts with current data.",
+  "validationFailed": "Some details need attention.",
+  "rateLimited": "Too many requests. Please try again shortly.",
+  "serverError": "A server error occurred. Please try again.",
+  "requestFailed": "The request could not be completed."
+}
