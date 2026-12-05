@@ -1,0 +1,190 @@
+{
+  "session": {
+    "idleExpired": "You were signed out after a period of inactivity.",
+    "endedElsewhere": "Your session ended in another tab."
+  },
+  "meta": {
+    "title": "Portfolio Hub — Your work, in focus",
+    "description": "Portfolio Hub helps professionals create a clear, shareable portfolio."
+  },
+  "accessibility": {
+    "skip": "Skip to content"
+  },
+  "brand": {
+    "home": "Portfolio Hub home"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "how": "How it works",
+    "principles": "Our principles",
+    "signIn": "Get started"
+  },
+  "language": {
+    "label": "Choose language",
+    "names": {
+      "en": "English",
+      "te": "తెలుగు",
+      "hi": "हिन्दी"
+    }
+  },
+  "theme": {
+    "light": "Switch to light theme",
+    "dark": "Switch to dark theme"
+  },
+  "hero": {
+    "eyebrow": "A home for your professional story",
+    "titleA": "Your work,",
+    "titleB": "in focus.",
+    "description": "A thoughtful portfolio says more than a list of roles. Bring your work, skills, and story together in one place made to be shared.",
+    "cta": "Explore the process",
+    "secondary": "Our principles",
+    "note": "Made for the work you’re proud of"
+  },
+  "preview": {
+    "aria": "Illustration of a polished professional portfolio",
+    "noteTop": "A profile that feels like you",
+    "available": "OPEN TO OPPORTUNITIES",
+    "name": "Riya Mehta",
+    "role": "Product designer · Bengaluru",
+    "bio": "I turn complex problems into clear, human experiences.",
+    "selectedWork": "SELECTED WORK",
+    "projectOne": "Making money feel simple",
+    "projectCategory": "PRODUCT DESIGN · FINTECH",
+    "projectTwo": "A calmer way to plan",
+    "projectCategoryTwo": "RESEARCH · WELLNESS",
+    "footer": "A little more about me",
+    "view": "View portfolio",
+    "noteBottom": "One link. Your whole story."
+  },
+  "process": {
+    "eyebrow": "A clear path from here",
+    "title": "Thoughtfully simple,\nfrom start to share.",
+    "description": "Your portfolio moves through a considered review before it goes public. You stay in control at every step.",
+    "buildTitle": "Make it yours",
+    "buildDescription": "Add the projects, skills, and details that show how you think and what you do best.",
+    "reviewTitle": "Review with care",
+    "reviewDescription": "Preview your work, choose what is public, then submit it for a human review.",
+    "shareTitle": "Share with confidence",
+    "shareDescription": "Once approved and published, share your own portfolio link wherever opportunity finds you."
+  },
+  "principles": {
+    "eyebrow": "Built on trust",
+    "titleA": "Your story.",
+    "titleB": "Your say.",
+    "description": "A professional portfolio should open doors while keeping you in control. Nothing is public until it has been reviewed, approved, and made visible by you.",
+    "pointOne": "You choose what to include",
+    "pointTwo": "A review before publication",
+    "pointThree": "Private by default, share when ready"
+  },
+  "footer": {
+    "copy": "A clearer way to show what you do.",
+    "back": "Back to top"
+  },
+  "layout": {
+    "adminArea": "Admin workspace",
+    "userArea": "Your workspace",
+    "dashboardNav": "Workspace navigation",
+    "overview": "Overview",
+    "settings": "Settings",
+    "backHome": "Back to public site",
+    "openMenu": "Open navigation",
+    "closeMenu": "Close navigation"
+  },
+  "system": {
+    "offline": "You are offline. Some features may be unavailable.",
+    "loading": "Loading page"
+  },
+  "health": {
+    "loading": "API: checking",
+    "healthy": "API: online",
+    "unavailable": "API: unavailable"
+  },
+  "components": {
+    "close": "Close"
+  },
+  "toast": {
+    "dismiss": "Dismiss notification"
+  },
+  "demo": {
+    "eyebrow": "Development only",
+    "title": "UI component library",
+    "description": "Accessible starter components used across Portfolio Hub. This showcase is available only in development.",
+    "actions": "Actions and preferences",
+    "toastTitle": "Preview notification",
+    "toastDescription": "The toast system is connected.",
+    "showToast": "Show toast",
+    "openModal": "Open modal",
+    "openDrawer": "Open drawer",
+    "confirm": "Confirm",
+    "formControls": "Form controls",
+    "inputLabel": "Full name",
+    "inputPlaceholder": "Enter a name",
+    "selectLabel": "Choose an option",
+    "optionOne": "Option one",
+    "optionTwo": "Option two",
+    "textareaLabel": "Short description",
+    "textareaPlaceholder": "Write a few words",
+    "fileLabel": "Choose a file",
+    "fileHint": "PDF, PNG or JPG",
+    "status": "Badges and skeletons",
+    "badgeNeutral": "Draft",
+    "badgeSuccess": "Approved",
+    "badgeWarning": "In review",
+    "badgeDanger": "Needs changes",
+    "table": "Table and pagination",
+    "tableCaption": "Example portfolio review rows",
+    "columnName": "Portfolio",
+    "columnStatus": "Status",
+    "rowOne": "Product design",
+    "rowTwo": "Research work",
+    "pagination": "Example pages",
+    "previous": "Previous",
+    "next": "Next",
+    "tabs": "Tabs",
+    "tabOne": "Overview",
+    "tabTwo": "Details",
+    "tabOneContent": "Overview tab content.",
+    "tabTwoContent": "Details tab content.",
+    "emptyState": "Empty state",
+    "emptyTitle": "Nothing here yet",
+    "emptyDescription": "An empty state explains what is missing and what the user can do next.",
+    "emptyAction": "Add an item",
+    "modalTitle": "Example modal",
+    "modalDescription": "Modal content stays inside a labelled dialog and can be dismissed with Escape.",
+    "drawerTitle": "Example drawer",
+    "drawerDescription": "The mobile drawer pattern can hold navigation or contextual actions.",
+    "confirmTitle": "Confirm this action?",
+    "confirmDescription": "This example demonstrates a confirmation step.",
+    "close": "Close",
+    "cancel": "Cancel",
+    "pseudoOn": "Enable pseudo-localization",
+    "pseudoOff": "Disable pseudo-localization"
+  },
+  "preferences": {
+    "languageSaveFailed": "Your language changed locally, but syncing the preference failed.",
+    "themeSaveFailed": "Your theme changed locally, but syncing the preference failed."
+  },
+  "analytics": {
+    "period": "Period",
+    "value": "Value",
+    "unknownPeriod": "Unknown period",
+    "noMetrics": "No metrics were returned for this period."
+  },
+  "notifications": {
+    "eyebrow": "Updates",
+    "title": "Notifications",
+    "description": "Review portfolio decisions and important account messages.",
+    "bell": "Open notifications",
+    "bellUnread": "Open notifications, {{count}} unread",
+    "emptyTitle": "You’re all caught up",
+    "emptyDescription": "New review decisions and system messages will appear here.",
+    "systemMessage": "System message",
+    "read": "Read",
+    "unread": "Unread",
+    "markRead": "Mark as read",
+    "markAll": "Mark all as read",
+    "pagination": "Notification pages",
+    "updateError": "Notifications could not be updated. Try again.",
+    "markAllSuccess": "All notifications marked as read."
+  }
+}
